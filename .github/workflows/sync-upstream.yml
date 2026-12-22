@@ -11,6 +11,6 @@ jobs:
       - name: Sync fork from upstream
         uses: aormsby/Fork-Sync-With-Upstream-action@v3.4.1
         with:
-          upstream_repository: "sqlsec/clover"
+          upstream_sync_repo: "sqlsec/clover"
           target_sync_branch: "main"
           target_repo_token: ${{ secrets.SYNC_TOKEN }}
